@@ -1,4 +1,4 @@
-package com.example.aihello;
+package com.example.aihello.controllers;
 
 import org.springframework.ai.chat.client.ChatClient;
 import org.springframework.ai.chat.client.ResponseEntity;

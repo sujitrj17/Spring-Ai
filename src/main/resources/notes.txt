@@ -1,0 +1,9 @@
+In Project Falcon, the retry limit is 7 and the owner is the payments team.
+NovaTech Remote Work & Leave Policy (Effective Jan 2026)
+Full-time employees are eligible for 24 days of paid annual leave per calendar year, accrued at 2 days per month. Unused leave up to 8 days can be carried forward to the next year; any excess expires on December 31. Sick leave is capped at 10 days annually and requires a medical certificate if an absence exceeds 2 consecutive working days. Employees working remotely must log their core availability hours between 10:30 AM and 4:30 PM IST.
+
+PulsePay API Rate Limits & Tier Quotas
+PulsePay enforces rate limits per API key based on subscription tiers. The Starter Tier allows 60 requests per minute (RPM) and supports payloads up to 2 MB. The Growth Tier increases this limit to 600 RPM with a 10 MB payload ceiling and includes automatic webhook retries up to 5 times with exponential backoff. Enterprise Tier customers receive custom dedicated throughput and a 99.99% uptime SLA. Exceeding any tier's RPM returns an HTTP 429 Too Many Requests response with a Retry-After header in seconds.
+
+NovaTech Travel & Meal Reimbursement Guidelines
+Employees traveling for client meetings may claim up to ₹1,800 per day for meals and ₹6,500 per night for hotel stays in Tier-1 cities (Mumbai, Bengaluru, Delhi NCR). For Tier-2 cities (such as Pune or Jaipur), the hotel cap is ₹4,200 per night. Alcohol, personal entertainment, and laundry services on trips shorter than 4 nights are strictly non-reimbursable. All expense claims must be submitted via the FinTrack portal within 15 days of trip completion along with itemized GST invoices.
