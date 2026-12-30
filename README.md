@@ -8,3 +8,5 @@ Needs Java 21, Maven and Ollama.
     curl sample "http://localhost:8080/ai/prompt?string=can%20get%20latest%20updated%20for%20december%202026%20news%20from%20network"
 
    curl -i -N http://localhost:8080/ai/interview?topic=interface%20default%20method
+
+http://localhost:8080/ai/movie?genre=romcom
