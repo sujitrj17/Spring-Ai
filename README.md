@@ -154,3 +154,16 @@ ollama run llama3.2:1b --verbose "Explain HashMap"   # timings
 1. RAG improvements: PDF loading, chunking, saved vectors, source display
 2. MCP: expose the study-topic tools as a server and connect a client
 3. Later: streaming and multi-step agent flows
+
+## Advanced rag
+
+
+| # | Test Focus | Question to Send to `/rag` | Expected Ground Truth Answer |
+| :--- | :--- | :--- | :--- |
+| 1 | Direct Lookup | What HTTP status code does PulsePay return if I exceed my rate limit, and what header comes with it? | HTTP `429 Too Many Requests` with a `Retry-After` header (in seconds). |
+| 2 | Rule Extraction | I was sick for 3 days in a row. Do I need to submit a doctor's note? | Yes, sick leave exceeding 2 consecutive working days requires a medical certificate. |
+| 3 | Numeric Reasoning | If I have 11 unused annual leave days at the end of December at NovaTech, how many days will I lose? | 3 days (up to 8 days carry forward; the excess expires on December 31). |
+| 4 | Multi-Condition | Can I claim laundry expenses for a 3-night client trip in Pune, and what is my nightly hotel limit? | No (laundry requires a trip of at least 4 nights), and the Tier-2 hotel cap for Pune is ₹4,200 per night. |
+| 5 | Schedule & SLA | How fast must an engineer respond to a Severity-1 outage on CloudVault, and how long are backups kept? | Initial response within 15 minutes; backups are retained for 30 days. |
+| 6 | Cross-Chunk (`topK >= 2`) | What are the core remote working hours at NovaTech, and what portal do I use to submit travel expenses? | 10:30 AM to 4:30 PM IST, submitted via the FinTrack portal. |
+| 7 | Hallucination Check | What is the maximum hotel reimbursement limit for international travel to London? | Should state that the provided documents do not mention international travel or London limits. |
