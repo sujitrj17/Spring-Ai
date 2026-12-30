@@ -27,7 +27,8 @@ public class ChatController {
             """;
 
     public ChatController(ChatClient.Builder builder) {
-        this.chatClient = builder.defaultAdvisors(new SimpleLoggerAdvisor())//inspect the exact prompt (including hidden JSON schema instructions) and print token/duration stats on the console,
+        this.chatClient = builder
+                .defaultAdvisors(new SimpleLoggerAdvisor())//inspect the exact prompt (including hidden JSON schema instructions) and print token/duration stats on the console,
                 // use SimpleLoggerAdvisor alongside .chatResponse().
                 .build();
     }
