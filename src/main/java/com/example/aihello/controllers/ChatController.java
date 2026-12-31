@@ -18,7 +18,10 @@ public class ChatController {
 
     private final ChatClient chatClient;
     String prompt2 = """
-            Give one Java interview question on {topic}, a short answer and two follow-up questions.
+            Write one Java interview question on {topic}.
+             question: the interview question.
+             answer: the solution in two sentences, not a question.
+             followup1 and followup2: two different follow-up questions. Do not leave them empty.
             """;
     String prompt1 = """
             Ask and answer one question on {topic} for {years} years of experience.
@@ -39,7 +42,7 @@ public class ChatController {
         return chatClient.prompt().user(prompt).call().content();
     }
 
-    public record InterviewQuestion(String question, String answer, List<String> followups) {
+    public record InterviewQuestion(String question, String answer, String followup1,String followup2) {
     }
 
     @GetMapping("/interview")
